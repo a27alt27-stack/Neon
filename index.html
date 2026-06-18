@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neon Codex Lab | Learn, Build, Showcase</title>
+  <meta name="description" content="A rainbow-gradient digital rain learning hub for custom website development, terminal practice, chatbot-guided labs, GitHub workflows, React tutorials, and project showcases." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <canvas id="matrix-rain" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#hero" aria-label="Neon Codex Lab home">
+      <span class="brand-mark">N</span>
+      <span>Neon Codex Lab</span>
+    </a>
+    <nav class="floating-tabs" aria-label="Primary navigation">
+      <a href="#lab">Lab</a>
+      <a href="#steps">Steps</a>
+      <a href="#terminal">Terminal</a>
+      <a href="#curriculum">Courses</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#publish">Publish</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="panel hero scroll-panel" data-theme="aurora">
+      <div class="section-banner">Custom Website Development • AI Guidance • Hands-on Labs</div>
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Build like Replit, learn like a course, present like CodePen.</p>
+          <h1>Make a personal coding app for lessons, labs, terminals, chatbots, and rainbow-space showcases.</h1>
+          <p class="hero-copy">Use this site as a blueprint for a private developer academy: plan features, practice commands, follow guided tutorials, track progress, and publish selected projects when you are ready.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#lab">Start building</a>
+            <a class="button ghost" href="#curriculum">View course map</a>
+          </div>
+        </div>
+        <div class="glass-card command-card" aria-label="Example build workflow">
+          <div class="card-toolbar"><span></span><span></span><span></span></div>
+          <pre><code>$ neon create website-lab
+✔ Linux-style workspace ready
+✔ React + Vite template installed
+✔ GitHub sync configured
+✔ Tutorials, labs, and docs generated
+
+$ npm run dev
+Local preview: http://localhost:5173</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="lab" class="panel scroll-panel" data-theme="spectrum">
+      <div class="section-banner">Architecture Blueprint</div>
+      <div class="two-column">
+        <div>
+          <h2>Core modules for your custom coding platform</h2>
+          <p>Create the app in layers so it can grow from a personal website into a full coding workspace.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><h3>AI Chat Coach</h3><p>Explains errors, suggests next steps, creates lesson plans, and reviews your code.</p></article>
+          <article class="feature-card"><h3>Linux Terminal</h3><p>Runs sandboxed commands, scaffolds files, installs packages, and documents every lab step.</p></article>
+          <article class="feature-card"><h3>Code Editor</h3><p>Supports HTML, CSS, JavaScript, React, Python, Node, Rust, and more with templates.</p></article>
+          <article class="feature-card"><h3>Live Preview</h3><p>Shows builds from multiple languages using previews, screenshots, logs, and deploy links.</p></article>
+          <article class="feature-card"><h3>GitHub Essentials</h3><p>Teaches commits, branches, pull requests, issues, README files, and portfolio publishing.</p></article>
+          <article class="feature-card"><h3>Progress Journal</h3><p>Tracks lessons, labs, quizzes, completed projects, notes, and proof-of-work artifacts.</p></article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="steps" class="panel scroll-panel" data-theme="spectrum">
+      <div class="section-banner">What to do step by step</div>
+      <h2>Start small, then upgrade into a full coding workspace</h2>
+      <div class="timeline">
+        <article><span>01</span><h3>Run this prototype</h3><p>Open the static site, review every section, and choose the first three projects you want to showcase.</p></article>
+        <article><span>02</span><h3>Turn it into React</h3><p>Create a Vite app, split the page into components, and keep the visual design working before adding backend features.</p></article>
+        <article><span>03</span><h3>Create lessons and labs</h3><p>Write beginner lessons for HTML, CSS, JavaScript, GitHub, React, and Linux commands with a checklist for each lab.</p></article>
+        <article><span>04</span><h3>Keep the terminal safe</h3><p>Use a simulated terminal first; only add real Linux containers after you can isolate commands, secrets, memory, and disk access.</p></article>
+        <article><span>05</span><h3>Publish selectively</h3><p>Commit projects, add README files and screenshots, then publish only the builds you have reviewed.</p></article>
+      </div>
+    </section>
+
+    <section id="terminal" class="panel scroll-panel" data-theme="nebula">
+      <div class="section-banner">Interactive Terminal + Chatbot Mockup</div>
+      <div class="workspace">
+        <aside class="chatbot" aria-label="Chatbot lesson assistant">
+          <h2>Chat Mentor</h2>
+          <div id="chat-log" class="chat-log" aria-live="polite"></div>
+          <div class="prompt-row">
+            <input id="chat-input" type="text" placeholder="Ask: How do I build a React banner?" />
+            <button id="ask-button">Ask</button>
+          </div>
+        </aside>
+        <section class="terminal" aria-label="Terminal simulator">
+          <div class="terminal-header">neon@workspace:~/labs</div>
+          <div id="terminal-output" class="terminal-output"></div>
+          <div class="terminal-controls">
+            <button data-command="help">help</button>
+            <button data-command="create react-app">create react-app</button>
+            <button data-command="git workflow">git workflow</button>
+            <button data-command="run tests">run tests</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="curriculum" class="panel scroll-panel" data-theme="comet">
+      <div class="section-banner">Step-by-step Course Materials</div>
+      <h2>Learning paths with lessons, labs, and proof of progress</h2>
+      <div class="timeline">
+        <article><span>01</span><h3>Web foundations</h3><p>HTML structure, semantic sections, forms, accessibility, CSS layouts, gradients, responsive design, and animations.</p></article>
+        <article><span>02</span><h3>JavaScript systems</h3><p>Variables, functions, DOM events, modules, fetch APIs, local storage, testing, and debugging workflows.</p></article>
+        <article><span>03</span><h3>React + Vite</h3><p>Components, props, state, routes, hooks, reusable UI, build tooling, and deployment previews.</p></article>
+        <article><span>04</span><h3>Backend basics</h3><p>Node servers, Python APIs, databases, authentication, environment variables, and secure secrets handling.</p></article>
+        <article><span>05</span><h3>GitHub portfolio</h3><p>Git commands, branches, pull requests, issues, projects, README docs, releases, and public/private publishing.</p></article>
+      </div>
+    </section>
+
+    <section id="showcase" class="panel scroll-panel" data-theme="orbit">
+      <div class="section-banner">Build Showcase</div>
+      <h2>Display material made with the terminal, chatbot, and lessons</h2>
+      <div class="showcase-grid">
+        <article class="project-card"><div class="project-preview gradient-one"></div><h3>Responsive Portfolio</h3><p>HTML/CSS lab with animated banners and documented design choices.</p></article>
+        <article class="project-card"><div class="project-preview gradient-two"></div><h3>React Dashboard</h3><p>Component lab with tabs, charts, GitHub issue tracking, and deployment notes.</p></article>
+        <article class="project-card"><div class="project-preview gradient-three"></div><h3>Python API Lab</h3><p>Backend lab showing endpoints, terminal logs, tests, and architecture diagrams.</p></article>
+      </div>
+    </section>
+
+    <section id="publish" class="panel scroll-panel" data-theme="eclipse">
+      <div class="section-banner">Private-first Publishing</div>
+      <h2>Keep it personal, then post selected work</h2>
+      <p>Draft lessons and labs privately, collect evidence of learning, then publish only approved projects to a portfolio, GitHub repository, blog post, or shareable class page.</p>
+      <div class="checklist">
+        <label><input type="checkbox" checked /> Save course notes and terminal history.</label>
+        <label><input type="checkbox" checked /> Add screenshots, READMEs, and build logs.</label>
+        <label><input type="checkbox" /> Review secrets before publishing.</label>
+        <label><input type="checkbox" /> Create a release and share the showcase link.</label>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
